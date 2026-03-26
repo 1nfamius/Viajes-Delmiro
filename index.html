@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" fetchpriority="high" href="resources/Caribe.webp">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico"/>
+  <meta name="description" content="Viajes Delmiro — Los adultos viajan gratis, los niños pagan.">
+  <title>Viajes Delmiro</title>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__brand">
+        <span class="header__logo">✦</span>
+        <span class="header__name">Viajes Delmiro</span>
+      </div>
+      <nav class="nav">
+        <a href="#portada" class="nav__link">Inicio</a>
+        <a href="#destinos" class="nav__link">Destinos</a>
+        <a href="#como-funciona" class="nav__link">Cómo funciona</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+      <a href="#contacto" class="btn btn--outline">Reservar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="portada">
+      <div class="hero__content">
+        <p class="hero__eyebrow">La agencia que lo cambia todo</p>
+        <h1 class="hero__title">
+          Los adultos<br>
+          <em>viajan gratis.</em><br>
+          Los niños pagan.
+        </h1>
+        <p class="hero__desc">
+          Sí, lo leíste bien. En Viajes Delmiro hemos dado la vuelta al mundo de los viajes
+          familiares. Los adultos no pagan nada, y los niños disfrutan de precios especiales.
+          ¡Porque viajar en familia no tiene por qué costar una fortuna!
+        </p>
+        <div class="hero__cta">
+          <a href="#destinos" class="btn btn--primary">Ver destinos</a>
+          <a href="#contacto" class="btn btn--ghost">Reservar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinos" id="destinos">
+      <div class="section-header">
+        <p class="section-eyebrow">Nuestros destinos</p>
+        <h2 class="section-title">Escápate al paraíso</h2>
+        <p class="section-desc">Tu próxima aventura familiar. Adultos sin coste, niños con tarifas increíbles.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <article class="card">
+          <div class="card__img">
+            <img src="/resources/Maldivas.webp" alt="Islas Maldivas" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Maldivas</h3>
+            <p class="card__desc">Aguas cristalinas, bungalows sobre el mar y puestas de sol infinitas. El destino perfecto para una familia que quiere lujo sin preocupaciones.</p>
+            <div class="card__price">
+              <div>
+                <span class="card__price-label">Niños desde</span>
+                <span class="card__price-amount">199€</span>
+              </div>
+              <span class="card__price-adults">Adultos: GRATIS</span>
+            </div>
+            <a href="#contacto" class="btn btn--card">Reservar este viaje</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img">
+            <img src="/resources/Japon.webp" alt="Japón" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Japón</h3>
+            <p class="card__desc">Templos milenarios, tecnología futurista y la gastronomía más sorprendente del mundo. Una aventura cultural que los pequeños no olvidarán.</p>
+            <div class="card__price">
+              <div>
+                <span class="card__price-label">Niños desde</span>
+                <span class="card__price-amount">349€</span>
+              </div>
+              <span class="card__price-adults">Adultos: GRATIS</span>
+            </div>
+            <a href="#contacto" class="btn btn--card">Reservar este viaje</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img">
+            <img src="/resources/Caribe.webp" alt="Caribe" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Caribe</h3>
+            <p class="card__desc">Arena blanca, sol garantizado y resorts todo incluido. El clásico de los viajes familiares con la mejor relación calidad-precio del mercado.</p>
+            <div class="card__price">
+              <div>
+                <span class="card__price-label">Niños desde</span>
+                <span class="card__price-amount">259€</span>
+              </div>
+              <span class="card__price-adults">Adultos: GRATIS</span>
+            </div>
+            <a href="#contacto" class="btn btn--card">Reservar este viaje</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img">
+            <img src="/resources/New York.webp" alt="Nueva York" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Nueva York</h3>
+            <p class="card__desc">La ciudad que nunca duerme espera a tu familia. Broadway, Central Park, los mejores museos del mundo y una energía única que lo cambia todo.</p>
+            <div class="card__price">
+              <div>
+                <span class="card__price-label">Niños desde</span>
+                <span class="card__price-amount">299€</span>
+              </div>
+              <span class="card__price-adults">Adultos: GRATIS</span>
+            </div>
+            <a href="#contacto" class="btn btn--card">Reservar este viaje</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img">
+            <img src="/resources/Kenia.webp" alt="Safari en Kenia" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Safari en Kenia</h3>
+            <p class="card__desc">Ver leones, elefantes y jirafas en libertad junto a tu familia es una experiencia que marcará a los más pequeños de por vida. Magia pura.</p>
+            <div class="card__price">
+              <div>
+                <span class="card__price-label">Niños desde</span>
+                <span class="card__price-amount">449€</span>
+              </div>
+              <span class="card__price-adults">Adultos: GRATIS</span>
+            </div>
+            <a href="#contacto" class="btn btn--card">Reservar este viaje</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img">
+            <img src="/resources/Paris.webp" alt="París" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">París</h3>
+            <p class="card__desc">La ciudad del amor se convierte en la ciudad de las familias. La Torre Eiffel, Disneyland Paris y la mejor gastronomía europea para toda la familia.</p>
+            <div class="card__price">
+              <div>
+                <span class="card__price-label">Niños desde</span>
+                <span class="card__price-amount">179€</span>
+              </div>
+              <span class="card__price-adults">Adultos: GRATIS</span>
+            </div>
+            <a href="#contacto" class="btn btn--card">Reservar este viaje</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="como-funciona" id="como-funciona">
+      <div class="como-funciona__inner">
+        <div class="section-header section-header--light">
+          <p class="section-eyebrow section-eyebrow--light">Sin letra pequeña</p>
+          <h2 class="section-title section-title--light">¿Cómo funciona?</h2>
+        </div>
+
+        <div class="pasos">
+          <div class="paso">
+            <span class="paso__numero">1</span>
+            <h3 class="paso__titulo">Elige tu destino</h3>
+            <p class="paso__desc">Selecciona entre nuestros más de 50 destinos disponibles en todo el mundo. Todos incluyen la promoción de adultos gratis.</p>
+          </div>
+          <div class="paso">
+            <span class="paso__numero">2</span>
+            <h3 class="paso__titulo">Confirma los viajeros</h3>
+            <p class="paso__desc">Indica cuántos adultos y niños viajan. Los adultos no pagan nada; cada niño abona una tarifa reducida según el destino.</p>
+          </div>
+          <div class="paso">
+            <span class="paso__numero">3</span>
+            <h3 class="paso__titulo">Reserva sin sorpresas</h3>
+            <p class="paso__desc">El precio que ves es el precio final. Sin cargos ocultos ni sorpresas al final del proceso. Paga y prepara las maletas.</p>
+          </div>
+          <div class="paso">
+            <span class="paso__numero">4</span>
+            <h3 class="paso__titulo">¡A volar!</h3>
+            <p class="paso__desc">Nuestro equipo gestiona todo: vuelos, hotel y traslados. Solo tienes que aparecer en el aeropuerto con tu familia y disfrutar.</p>
+          </div>
+        </div>
+
+        <div class="condiciones">
+          <h3 class="condiciones__titulo">Condiciones de la promoción</h3>
+          <ul class="condiciones__lista">
+            <li>Válida para grupos de al menos 1 niño (entre 2 y 17 años) y 1 adulto (18+).</li>
+            <li>Los adultos viajan gratis en vuelo y alojamiento base.</li>
+            <li>Suplementos de temporada alta pueden aplicarse a los niños.</li>
+            <li>Reservas con mínimo 30 días de antelación.</li>
+            <li>No acumulable con otras ofertas o descuentos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <div class="contacto__inner">
+        <div class="contacto__info">
+          <p class="section-eyebrow">¿Tienes dudas?</p>
+          <h2 class="section-title">Hablemos</h2>
+          <p class="contacto__desc">Cuéntanos a dónde quieres ir y cuántos sois. Nuestro equipo te preparará una propuesta personalizada sin compromiso en menos de 24 horas.</p>
+          <div class="contacto__datos">
+            <p>📞 <strong>900 123 456</strong></p>
+            <p>✉️ <strong>hola@viajesdelmiro.es</strong></p>
+            <p>📍 <strong>Calle Gran Vía, 42, Madrid</strong></p>
+          </div>
+        </div>
+
+        <form class="formulario" action="#" method="post">
+          <div class="formulario__campo">
+            <label for="nombre" class="formulario__label">Nombre</label>
+            <input type="text" id="nombre" name="nombre" class="formulario__input" placeholder="Tu nombre completo" required>
+          </div>
+          <div class="formulario__campo">
+            <label for="email" class="formulario__label">Correo electrónico</label>
+            <input type="email" id="email" name="email" class="formulario__input" placeholder="tu@correo.es" required>
+          </div>
+          <div class="formulario__campo">
+            <label for="mensaje" class="formulario__label">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" class="formulario__textarea" rows="5" placeholder="Cuéntanos tu viaje soñado..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">✦ Viajes Delmiro</span>
+        <p class="footer__slogan">Porque viajar en familia no debería costar una fortuna.</p>
+      </div>
+      <nav class="footer__links">
+        <a href="#portada" class="footer__link">Inicio</a>
+        <a href="#destinos" class="footer__link">Destinos</a>
+        <a href="#como-funciona" class="footer__link">Cómo funciona</a>
+        <a href="#contacto" class="footer__link">Contacto</a>
+      </nav>
+      <div class="footer__social">
+        <p>📘 Facebook &nbsp;|&nbsp; 📸 Instagram &nbsp;|&nbsp; 🐦 Twitter</p>
+        <p>Tel: 900 123 456</p>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2026 Viajes Delmiro S.L. — Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+</body>
+</html>
